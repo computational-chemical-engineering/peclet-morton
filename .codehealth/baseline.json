@@ -1,18 +1,18 @@
 {
  "meta": {
   "tool": "cce-code-health",
-  "version": "0.3.0",
+  "version": "0.4.1.dev51+g5c15fd946",
   "backends": {
    "complexipy": "8.3.0",
    "lizard": "1.26.0"
   },
   "profile": "python@0",
   "profiles": {
-   "cpp": "cpp@1"
+   "cpp": "cpp@2"
   },
-  "config": "trial:.codehealth/config.toml",
-  "repo": "morton-ratchet",
-  "ref": "8bbdd09797ce3d1457d44075870906e4a04e91ee",
+  "config": "3f2120c6179f4fc852f1ba7d788af1ca4edb0738:.codehealth/config.toml",
+  "repo": "morton-cpp2",
+  "ref": "3f2120c6179f4fc852f1ba7d788af1ca4edb0738",
   "schema": 1
  },
  "totals": {
@@ -25,7 +25,15 @@
   "functions_with_debt": 5,
   "brain_functions": 0,
   "file_smells": 1,
-  "errors": 0
+  "errors": 0,
+  "headline": {
+   "score": 9.44,
+   "debt": 19.0,
+   "fn_nloc": 1266,
+   "debt_per_kloc": 15.01,
+   "k": 260.0,
+   "exclude_zones": []
+  }
  },
  "files": {
   "benchmarks/bench.cpp": {
@@ -2669,7 +2677,8 @@
    "nloc": 364,
    "health": 9.51,
    "file_smells": 1,
-   "errors": 0
+   "errors": 0,
+   "score": 9.69
   },
   "device": {
    "functions": 5,
@@ -2682,7 +2691,8 @@
    "nloc": 0,
    "health": 10.0,
    "file_smells": 0,
-   "errors": 0
+   "errors": 0,
+   "score": 10.0
   },
   "host": {
    "functions": 117,
@@ -2695,7 +2705,8 @@
    "nloc": 1314,
    "health": 9.8,
    "file_smells": 0,
-   "errors": 0
+   "errors": 0,
+   "score": 9.4
   }
  }
 }
